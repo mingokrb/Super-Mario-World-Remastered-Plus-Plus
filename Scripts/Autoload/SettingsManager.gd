@@ -88,8 +88,8 @@ var settings_template := {
 var raw_file: FileAccess = null
 
 func _ready() -> void:
-	if FileAccess.file_exists("user://settings.cfg") == false:
-		save_settings()
+	#if !FileAccess.file_exists("user://settings.cfg"):
+	save_settings()
 	settings_file = get_file()
 	apply_settings(settings_file)
 

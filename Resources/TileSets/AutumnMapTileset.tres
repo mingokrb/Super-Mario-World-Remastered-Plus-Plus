@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=23 format=3 uid="uid://0b6ud4q8kmhm"]
+[gd_resource type="TileSet" format=3 uid="uid://0b6ud4q8kmhm"]
 
 [ext_resource type="Texture2D" uid="uid://d3u8brmy0sdnw" path="res://Assets/Sprites/Tilesets/MapTiles/Terrain/Autumn/MainIslandAutumnTiles.png" id="1_5v775"]
 [ext_resource type="Texture2D" uid="uid://pd85mvi10gi8" path="res://Assets/Sprites/Tilesets/MapTiles/Terrain/Autumn/YoshiIslandAutumnTiles.png" id="2_lkkax"]

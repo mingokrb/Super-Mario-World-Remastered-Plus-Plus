@@ -1,4 +1,4 @@
-[gd_resource type="FontFile" load_steps=3 format=4 uid="uid://6g3u1s5oh7wq"]
+[gd_resource type="FontFile" format=4 uid="uid://6g3u1s5oh7wq"]
 
 [sub_resource type="Image" id="Image_s6vli"]
 data = {
@@ -23,8 +23,17 @@ antialiasing = 0
 subpixel_positioning = 0
 allow_system_fallback = false
 hinting = 0
-oversampling = 1.0
 fixed_size = 16
+oversampling = 1.0
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 8.0
 cache/0/16/0/descent = 8.0
 cache/0/16/0/underline_position = 0.0

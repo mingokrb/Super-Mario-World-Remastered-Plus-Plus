@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://bi6g06uvigns2"]
+[gd_scene format=3 uid="uid://bi6g06uvigns2"]
 
 [ext_resource type="Script" uid="uid://6oekgnpvrxo6" path="res://Scripts/UI/player_select.gd" id="1_fskb2"]
 [ext_resource type="Texture2D" uid="uid://5pk0boo12kaf" path="res://Assets/Sprites/UI/PlayBG.png" id="1_lxqto"]
@@ -25,7 +25,7 @@ shader_parameter/offset = Vector2(0, 0)
 [sub_resource type="CircleShape2D" id="CircleShape2D_3k4v3"]
 radius = 3.0
 
-[node name="CharacterSelect" type="Control"]
+[node name="CharacterSelect" type="Control" unique_id=1082441945]
 process_mode = 3
 visible = false
 layout_mode = 3
@@ -37,7 +37,7 @@ grow_vertical = 2
 script = ExtResource("1_fskb2")
 metadata/_edit_use_anchors_ = true
 
-[node name="BG" type="TextureRect" parent="."]
+[node name="BG" type="TextureRect" parent="." unique_id=332347021]
 visible = false
 material = SubResource("ShaderMaterial_t4pxw")
 layout_mode = 1
@@ -49,7 +49,7 @@ grow_vertical = 2
 texture = ExtResource("1_lxqto")
 stretch_mode = 1
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1527987799]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -64,7 +64,7 @@ horizontal_alignment = 1
 vertical_alignment = 2
 uppercase = true
 
-[node name="Confirmation" type="Label" parent="."]
+[node name="Confirmation" type="Label" parent="." unique_id=2595635]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -83,7 +83,7 @@ horizontal_alignment = 1
 vertical_alignment = 2
 uppercase = true
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1282815249]
 layout_mode = 0
 offset_top = 46.0
 offset_right = 140.0
@@ -93,7 +93,7 @@ theme_override_constants/margin_top = 4
 theme_override_constants/margin_right = 4
 theme_override_constants/margin_bottom = 4
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=462815485]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -101,21 +101,21 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="GridContainer" type="GridContainer" parent="CenterContainer"]
+[node name="GridContainer" type="GridContainer" parent="CenterContainer" unique_id=1318073880]
 layout_mode = 2
 columns = 11
 
-[node name="P1Cursor" type="Node2D" parent="."]
+[node name="P1Cursor" type="Node2D" parent="." unique_id=370009885]
 visible = false
 modulate = Color(0.423529, 0.733333, 1, 1)
 top_level = true
 z_index = 4096
 position = Vector2(208, 184)
 
-[node name="Sprite" type="Sprite2D" parent="P1Cursor"]
+[node name="Sprite" type="Sprite2D" parent="P1Cursor" unique_id=1929926914]
 texture = ExtResource("6_txqgy")
 
-[node name="Text" type="Label" parent="P1Cursor"]
+[node name="Text" type="Label" parent="P1Cursor" unique_id=1572600064]
 offset_left = -1.0
 offset_top = -2.0
 offset_right = 7.0
@@ -123,25 +123,25 @@ offset_bottom = 6.0
 theme_override_fonts/font = ExtResource("2_uh84k")
 text = "1"
 
-[node name="Area" type="Area2D" parent="P1Cursor"]
+[node name="Area" type="Area2D" parent="P1Cursor" unique_id=368287979]
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="P1Cursor/Area"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="P1Cursor/Area" unique_id=1703920428]
 position = Vector2(-2, -2)
 shape = SubResource("CircleShape2D_3k4v3")
 
-[node name="P2Cursor" type="Node2D" parent="."]
+[node name="P2Cursor" type="Node2D" parent="." unique_id=497169343]
 visible = false
 modulate = Color(1, 0, 0, 1)
 top_level = true
 z_index = 4096
 position = Vector2(224, 184)
 
-[node name="Sprite" type="Sprite2D" parent="P2Cursor"]
+[node name="Sprite" type="Sprite2D" parent="P2Cursor" unique_id=1982303980]
 texture = ExtResource("6_txqgy")
 flip_h = true
 
-[node name="Text" type="Label" parent="P2Cursor"]
+[node name="Text" type="Label" parent="P2Cursor" unique_id=434479421]
 offset_left = -7.0
 offset_top = -2.0
 offset_right = 1.0
@@ -149,26 +149,26 @@ offset_bottom = 6.0
 theme_override_fonts/font = ExtResource("2_uh84k")
 text = "2"
 
-[node name="Area" type="Area2D" parent="P2Cursor"]
+[node name="Area" type="Area2D" parent="P2Cursor" unique_id=575754074]
 position = Vector2(4, 0)
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="P2Cursor/Area"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="P2Cursor/Area" unique_id=138441733]
 position = Vector2(-2, -2)
 shape = SubResource("CircleShape2D_3k4v3")
 
-[node name="P3Cursor" type="Node2D" parent="."]
+[node name="P3Cursor" type="Node2D" parent="." unique_id=1292033576]
 visible = false
 modulate = Color(0, 1, 0, 1)
 top_level = true
 z_index = 4096
 position = Vector2(240, 184)
 
-[node name="Sprite" type="Sprite2D" parent="P3Cursor"]
+[node name="Sprite" type="Sprite2D" parent="P3Cursor" unique_id=1432526952]
 texture = ExtResource("6_txqgy")
 flip_v = true
 
-[node name="Text" type="Label" parent="P3Cursor"]
+[node name="Text" type="Label" parent="P3Cursor" unique_id=1819216332]
 offset_left = -1.0
 offset_top = -7.0
 offset_right = 7.0
@@ -176,27 +176,27 @@ offset_bottom = 1.0
 theme_override_fonts/font = ExtResource("2_uh84k")
 text = "3"
 
-[node name="Area" type="Area2D" parent="P3Cursor"]
+[node name="Area" type="Area2D" parent="P3Cursor" unique_id=599897118]
 position = Vector2(0, 4)
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="P3Cursor/Area"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="P3Cursor/Area" unique_id=2143302403]
 position = Vector2(-2, -2)
 shape = SubResource("CircleShape2D_3k4v3")
 
-[node name="P4Cursor" type="Node2D" parent="."]
+[node name="P4Cursor" type="Node2D" parent="." unique_id=1451745179]
 visible = false
 modulate = Color(1, 1, 0, 1)
 top_level = true
 z_index = 4096
 position = Vector2(256, 184)
 
-[node name="Sprite" type="Sprite2D" parent="P4Cursor"]
+[node name="Sprite" type="Sprite2D" parent="P4Cursor" unique_id=1340323555]
 texture = ExtResource("6_txqgy")
 flip_h = true
 flip_v = true
 
-[node name="Text" type="Label" parent="P4Cursor"]
+[node name="Text" type="Label" parent="P4Cursor" unique_id=1912423896]
 offset_left = -7.0
 offset_top = -7.0
 offset_right = 1.0
@@ -204,11 +204,11 @@ offset_bottom = 1.0
 theme_override_fonts/font = ExtResource("2_uh84k")
 text = "4"
 
-[node name="Area" type="Area2D" parent="P4Cursor"]
+[node name="Area" type="Area2D" parent="P4Cursor" unique_id=1583835380]
 position = Vector2(4, 4)
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="P4Cursor/Area"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="P4Cursor/Area" unique_id=1981228750]
 position = Vector2(-2, -2)
 shape = SubResource("CircleShape2D_3k4v3")
 

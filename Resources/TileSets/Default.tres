@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=70 format=3 uid="uid://b40euarkcv2yh"]
+[gd_resource type="TileSet" format=3 uid="uid://b40euarkcv2yh"]
 
 [ext_resource type="Texture2D" uid="uid://bp7nq21d83g4u" path="res://Assets/Sprites/Tilesets/Terrains/OverworldTerrain.png" id="1_orxwc"]
 [ext_resource type="Texture2D" uid="uid://cy0884nkg54mb" path="res://Assets/Sprites/Tilesets/Semi-Solids/OverworldSemiSolids.png" id="2_ssgim"]

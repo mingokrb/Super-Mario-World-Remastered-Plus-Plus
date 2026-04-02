@@ -1,7 +1,7 @@
-[gd_scene load_steps=19 format=3 uid="uid://e51luoo6jgbj"]
+[gd_scene format=3 uid="uid://e51luoo6jgbj"]
 
 [ext_resource type="Script" uid="uid://dt6ibe8m37nuc" path="res://Scripts/UI/multiplayer_lobby.gd" id="1_glxqh"]
-[ext_resource type="Texture2D" uid="uid://dqej01bqpksbg" path="res://Assets/Sprites/UI/OnlineBG.png" id="2_1e67q"]
+[ext_resource type="Texture2D" uid="uid://cf78jsjagixdu" path="res://Assets/Sprites/UI/OnlineBG.png" id="2_1e67q"]
 [ext_resource type="FontFile" uid="uid://bhqyq3yxbvqkd" path="res://Assets/Sprites/UI/HUD/HUDFont.png" id="3_8f6ai"]
 [ext_resource type="FontFile" uid="uid://cv4egxyou0iuv" path="res://Resources/Fonts/Undead Pixel 8.ttf" id="3_tutan"]
 [ext_resource type="Texture2D" uid="uid://kjiw82n0hfn2" path="res://Assets/Sprites/UI/PauseBox.png" id="4_cgwbv"]
@@ -27,6 +27,20 @@ shader = SubResource("Shader_wlvjm")
 shader_parameter/motion = Vector2(-4, -4)
 shader_parameter/scale = 1.0
 shader_parameter/offset = Vector2(0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_be4se"]
+bg_color = Color(0, 0, 0, 0.2509804)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 3
+shadow_color = Color(0, 0, 0, 0.2509804)
+shadow_size = 2
+shadow_offset = Vector2(2, 2)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_be4se"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i5sxn"]
 texture = ExtResource("4_cgwbv")
@@ -87,17 +101,17 @@ _data = {
 &"RESET": SubResource("Animation_cvyh1")
 }
 
-[node name="MultiplayerLobby" type="Node"]
+[node name="MultiplayerLobby" type="Node" unique_id=69155617]
 script = ExtResource("1_glxqh")
 
-[node name="Music" type="AudioStreamPlayer" parent="."]
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=665509279]
 autoplay = true
 bus = &"Music"
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1082512737]
 layer = 128
 
-[node name="Control" type="Control" parent="CanvasLayer"]
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1454976047]
 z_index = 4096
 z_as_relative = false
 layout_mode = 3
@@ -108,7 +122,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="BG" type="TextureRect" parent="CanvasLayer/Control"]
+[node name="BG" type="TextureRect" parent="CanvasLayer/Control" unique_id=1089314195]
 z_index = -10
 material = SubResource("ShaderMaterial_lrvhq")
 layout_mode = 1
@@ -120,91 +134,127 @@ grow_vertical = 2
 texture = ExtResource("2_1e67q")
 stretch_mode = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control"]
+[node name="Panel" type="Panel" parent="CanvasLayer/Control" unique_id=987297309]
+custom_minimum_size = Vector2(380, 220)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -136.0
-offset_top = -87.0
-offset_right = 136.0
-offset_bottom = 26.0
 grow_horizontal = 2
 grow_vertical = 2
-mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_be4se")
 
-[node name="IPEnter" type="LineEdit" parent="CanvasLayer/Control/VBoxContainer"]
-layout_mode = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("3_tutan")
-theme_override_font_sizes/font_size = 16
-theme_override_styles/normal = SubResource("StyleBoxTexture_i5sxn")
-placeholder_text = "Server IP:"
-alignment = 1
-
-[node name="Port" type="LineEdit" parent="CanvasLayer/Control/VBoxContainer"]
-layout_mode = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("3_tutan")
-theme_override_font_sizes/font_size = 16
-theme_override_styles/normal = SubResource("StyleBoxTexture_i5sxn")
-placeholder_text = "Server Port:"
-alignment = 1
-
-[node name="UserName" type="LineEdit" parent="CanvasLayer/Control"]
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Control" unique_id=1819887181]
 layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
+anchors_preset = 15
+anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -88.0
-offset_top = -31.0
-offset_right = 80.0
 grow_horizontal = 2
-grow_vertical = 0
-text = "Player"
-placeholder_text = "Username"
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 20
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/MarginContainer" unique_id=719910677]
+layout_mode = 2
 alignment = 1
 
-[node name="Label" type="Label" parent="CanvasLayer/Control"]
-layout_mode = 0
-offset_left = 152.0
-offset_top = 224.0
-offset_right = 320.0
-offset_bottom = 240.0
+[node name="Label2" type="Label" parent="CanvasLayer/Control/MarginContainer/VBoxContainer" unique_id=732283517]
+layout_mode = 2
+size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("3_8f6ai")
-text = "Nickname:"
+theme_override_font_sizes/font_size = 32
+text = "ONLINE"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="JoinButton" type="Button" parent="CanvasLayer/Control"]
+[node name="HSeparator3" type="HSeparator" parent="CanvasLayer/Control/MarginContainer/VBoxContainer" unique_id=2025518569]
 layout_mode = 2
-offset_left = 176.0
-offset_top = 104.0
-offset_right = 304.0
-offset_bottom = 122.0
+theme_override_styles/separator = SubResource("StyleBoxEmpty_be4se")
+
+[node name="IPnPort" type="VBoxContainer" parent="CanvasLayer/Control/MarginContainer/VBoxContainer" unique_id=330039418]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="IPEnter" type="LineEdit" parent="CanvasLayer/Control/MarginContainer/VBoxContainer/IPnPort" unique_id=779381868]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_tutan")
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBoxTexture_i5sxn")
+placeholder_text = "Server IP"
+alignment = 1
+
+[node name="Port" type="LineEdit" parent="CanvasLayer/Control/MarginContainer/VBoxContainer/IPnPort" unique_id=782483338]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_tutan")
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBoxTexture_i5sxn")
+text = "25565"
+placeholder_text = "Server Port"
+alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/Control/MarginContainer/VBoxContainer" unique_id=949198169]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_be4se")
+
+[node name="HostJoin" type="VBoxContainer" parent="CanvasLayer/Control/MarginContainer/VBoxContainer" unique_id=2025003898]
+layout_mode = 2
+
+[node name="JoinButton" type="Button" parent="CanvasLayer/Control/MarginContainer/VBoxContainer/HostJoin" unique_id=1880941018]
+custom_minimum_size = Vector2(160, 20)
+layout_mode = 2
+size_flags_horizontal = 4
 focus_mode = 0
 theme_override_colors/font_color = Color(0.65098, 1, 1, 1)
 theme_override_fonts/font = ExtResource("3_8f6ai")
 theme_override_styles/normal = SubResource("StyleBoxTexture_dc8kr")
 text = "JOIN SERVER"
 
-[node name="HostButton" type="Button" parent="CanvasLayer/Control"]
+[node name="HostButton" type="Button" parent="CanvasLayer/Control/MarginContainer/VBoxContainer/HostJoin" unique_id=980166832]
+custom_minimum_size = Vector2(160, 20)
 layout_mode = 2
-offset_left = 176.0
-offset_top = 136.0
-offset_right = 304.0
-offset_bottom = 154.0
+size_flags_horizontal = 4
 theme_override_colors/font_color = Color(1, 0.765143, 0.784284, 1)
 theme_override_fonts/font = ExtResource("3_8f6ai")
 theme_override_styles/normal = SubResource("StyleBoxTexture_b6c32")
 text = "HOST SERVER"
 
-[node name="ApplyNotification" type="NinePatchRect" parent="CanvasLayer/Control"]
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/Control/MarginContainer/VBoxContainer" unique_id=1421639155]
+layout_mode = 2
+theme_override_constants/separation = 8
+theme_override_styles/separator = SubResource("StyleBoxEmpty_be4se")
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/MarginContainer/VBoxContainer" unique_id=1988106014]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("3_8f6ai")
+text = "NICKNAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="Username" type="LineEdit" parent="CanvasLayer/Control/MarginContainer/VBoxContainer" unique_id=1538316737]
+custom_minimum_size = Vector2(140, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("3_8f6ai")
+theme_override_font_sizes/font_size = 14
+text = "PLAYER"
+placeholder_text = "NICKNAME"
+alignment = 1
+max_length = 10
+
+[node name="ApplyNotification" type="NinePatchRect" parent="CanvasLayer/Control" unique_id=62761426]
 z_index = 4096
 layout_mode = 0
 offset_left = 336.0
@@ -217,7 +267,7 @@ patch_margin_top = 4
 patch_margin_right = 4
 patch_margin_bottom = 4
 
-[node name="Label" type="Label" parent="CanvasLayer/Control/ApplyNotification"]
+[node name="Label" type="Label" parent="CanvasLayer/Control/ApplyNotification" unique_id=1337183088]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -232,12 +282,11 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer/Control/ApplyNotification"]
-libraries = {
-&"": SubResource("AnimationLibrary_rg74y")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer/Control/ApplyNotification" unique_id=786696]
+libraries/ = SubResource("AnimationLibrary_rg74y")
 
-[node name="ApplyNotification2" type="NinePatchRect" parent="CanvasLayer/Control"]
+[node name="ApplyNotification2" type="NinePatchRect" parent="CanvasLayer/Control" unique_id=57037138]
+visible = false
 z_index = -1
 layout_mode = 0
 offset_left = 128.0
@@ -250,16 +299,16 @@ patch_margin_top = 4
 patch_margin_right = 4
 patch_margin_bottom = 4
 
-[node name="SaveSelect" parent="CanvasLayer/Control" instance=ExtResource("13_hxlhd")]
+[node name="SaveSelect" parent="CanvasLayer/Control" unique_id=225702431 instance=ExtResource("13_hxlhd")]
 visible = false
 layout_mode = 1
 
-[node name="CharacterSelect" parent="CanvasLayer/Control" instance=ExtResource("10_be4se")]
+[node name="CharacterSelect" parent="CanvasLayer/Control" unique_id=758907558 instance=ExtResource("10_be4se")]
 layout_mode = 1
 
 [connection signal="game_entered" from="." to="CanvasLayer/Control/SaveSelect" method="enter_game"]
 [connection signal="open_save" from="." to="CanvasLayer/Control/SaveSelect" method="enter"]
-[connection signal="pressed" from="CanvasLayer/Control/JoinButton" to="." method="_on_join_button_pressed"]
-[connection signal="pressed" from="CanvasLayer/Control/HostButton" to="." method="_on_host_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Control/MarginContainer/VBoxContainer/HostJoin/JoinButton" to="." method="_on_join_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Control/MarginContainer/VBoxContainer/HostJoin/HostButton" to="." method="_on_host_button_pressed"]
 [connection signal="save_selected" from="CanvasLayer/Control/SaveSelect" to="CanvasLayer/Control/SaveSelect" method="close"]
 [connection signal="save_selected" from="CanvasLayer/Control/SaveSelect" to="CanvasLayer/Control/CharacterSelect" method="open"]

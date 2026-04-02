@@ -34,9 +34,9 @@ func _process(delta: float) -> void:
 		run_check()
 
 func verify_rom() -> bool:
-	var rom_path := "user://baserom.sfc"
-	if !FileAccess.file_exists(rom_path):
-		rom_path = "res://baserom.sfc"
+	var rom_path := "res://baserom.sfc"
+	#if !FileAccess.file_exists(rom_path):
+	#	rom_path = "res://baserom.sfc"
 	return valid_hashes.has(FileAccess.get_sha256(rom_path))
 
 func proceed() -> void:

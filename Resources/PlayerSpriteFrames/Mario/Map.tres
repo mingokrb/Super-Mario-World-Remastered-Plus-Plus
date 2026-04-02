@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=50 format=3 uid="uid://d124ylm0askxf"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://d124ylm0askxf"]
 
 [ext_resource type="Texture2D" uid="uid://jrg8l1abf41g" path="res://Assets/Sprites/Characters/Mario/MapSprites.png" id="1_blyn1"]
 

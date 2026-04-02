@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://dbb6agbf0wis1"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dbb6agbf0wis1"]
 
 [sub_resource type="Shader" id="Shader_663bk"]
 code = "// NOTE: Shader automatically converted from Godot Engine 4.3.dev1's CanvasItemMaterial.

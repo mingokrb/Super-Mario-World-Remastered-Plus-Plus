@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=50 format=3 uid="uid://coqespul514fd"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://coqespul514fd"]
 
 [ext_resource type="Texture2D" uid="uid://cro2fppq1cx75" path="res://Assets/Sprites/Characters/Luigi/MapSprites.png" id="1_db7s7"]
 

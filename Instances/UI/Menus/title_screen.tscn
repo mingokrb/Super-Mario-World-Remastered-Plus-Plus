@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=3 uid="uid://m8b8qt3r5ujn"]
+[gd_scene format=3 uid="uid://m8b8qt3r5ujn"]
 
 [ext_resource type="Script" uid="uid://bwvf2ferwbjvq" path="res://Scripts/UI/title_screen.gd" id="1_vemv5"]
 [ext_resource type="Texture2D" uid="uid://brpkusquyfnyu" path="res://Assets/Sprites/UI/MainBG.png" id="2_aihp8"]
@@ -86,7 +86,7 @@ shader_parameter/motion = Vector2(-8, -8)
 shader_parameter/scale = 1.0
 shader_parameter/offset = Vector2(0, 0)
 
-[node name="TitleScreen" type="Control"]
+[node name="TitleScreen" type="Control" unique_id=1123607555]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -96,7 +96,7 @@ grow_vertical = 2
 script = ExtResource("1_vemv5")
 metadata/_edit_use_anchors_ = true
 
-[node name="CircleShow" type="ColorRect" parent="."]
+[node name="CircleShow" type="ColorRect" parent="." unique_id=1943710531]
 z_index = 5
 material = SubResource("ShaderMaterial_knxcf")
 layout_mode = 1
@@ -107,14 +107,12 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="CircleAnim" type="AnimationPlayer" parent="CircleShow"]
+[node name="CircleAnim" type="AnimationPlayer" parent="CircleShow" unique_id=75720142]
 root_node = NodePath("../..")
-libraries = {
-&"": SubResource("AnimationLibrary_u67xq")
-}
-autoplay = "Show"
+libraries/ = SubResource("AnimationLibrary_u67xq")
+autoplay = &"Show"
 
-[node name="Main" type="TextureRect" parent="."]
+[node name="Main" type="TextureRect" parent="." unique_id=1953463490]
 z_index = -10
 material = SubResource("ShaderMaterial_jsnwt")
 layout_mode = 1
@@ -126,7 +124,7 @@ grow_vertical = 2
 texture = ExtResource("2_aihp8")
 stretch_mode = 1
 
-[node name="Logo" type="TextureRect" parent="."]
+[node name="Logo" type="TextureRect" parent="." unique_id=1461966506]
 top_level = true
 layout_mode = 1
 anchors_preset = -1
@@ -139,7 +137,7 @@ texture = ExtResource("3_h7vyc")
 stretch_mode = 3
 metadata/_edit_use_anchors_ = true
 
-[node name="Border" type="NinePatchRect" parent="."]
+[node name="Border" type="NinePatchRect" parent="." unique_id=776293633]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -148,39 +146,39 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("4_qedfh")
 
-[node name="Music" type="AudioStreamPlayer" parent="."]
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=61432605]
 stream = ExtResource("5_hxm7t")
 autoplay = true
 bus = &"Music"
 
-[node name="MainMenuSelections" parent="." instance=ExtResource("6_ib3oy")]
+[node name="MainMenuSelections" parent="." unique_id=1685798112 instance=ExtResource("6_ib3oy")]
 layout_mode = 1
 options = Array[String](["Play Game", "Options", "Custom Levels", "Quit Game", "", ""])
 option_colours = Array[Color]([Color(0, 1, 0, 1), Color(0.816353, 0.489456, 0.85536, 1), Color(0, 0.741176, 1, 1), Color(1, 0.312295, 0.248026, 1), Color(0, 0, 0, 1)])
 initial_active = true
 
-[node name="MainMenuSelections2" parent="." instance=ExtResource("6_ib3oy")]
+[node name="MainMenuSelections2" parent="." unique_id=116770704 instance=ExtResource("6_ib3oy")]
 layout_mode = 1
 options = Array[String](["Local", "Online", "", "", "", ""])
 option_colours = Array[Color]([Color(1, 0.54592, 0.347146, 1), Color(0, 1, 0, 1), Color(0.816353, 0.489456, 0.85536, 1), Color(1, 0.312295, 0.248026, 1), Color(0, 0, 0, 1)])
 can_exit = true
 
-[node name="PlayerAmountSelect" parent="." instance=ExtResource("7_r62vo")]
+[node name="PlayerAmountSelect" parent="." unique_id=832188382 instance=ExtResource("7_r62vo")]
 visible = false
 layout_mode = 1
 
-[node name="SaveSelect" parent="." instance=ExtResource("8_exupd")]
+[node name="SaveSelect" parent="." unique_id=3714596 instance=ExtResource("8_exupd")]
 visible = false
 layout_mode = 1
 
-[node name="DeviceAssigner" parent="." instance=ExtResource("9_3nnpx")]
+[node name="DeviceAssigner" parent="." unique_id=821402433 instance=ExtResource("9_3nnpx")]
 visible = false
 layout_mode = 1
 
-[node name="CharacterSelect" parent="." instance=ExtResource("10_fdcae")]
+[node name="CharacterSelect" parent="." unique_id=750035946 instance=ExtResource("10_fdcae")]
 layout_mode = 1
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1980396405]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -195,7 +193,7 @@ text = "V 1.1
 vertical_alignment = 1
 uppercase = true
 
-[node name="CampaignSelector" parent="." instance=ExtResource("12_xs36h")]
+[node name="CampaignSelector" parent="." unique_id=947607000 instance=ExtResource("12_xs36h")]
 visible = false
 layout_mode = 1
 
